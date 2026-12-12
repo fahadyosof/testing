@@ -216,7 +216,7 @@ $result = $connaction->query($query);
 
                                 <a href="index.php?delete=<?php echo $row['id']; ?>"
                                 class="btn btn-danger btn-sm"
-                                onclick="return confirm('Are you sure you want to delete?')">
+                                  onclick="return confirm('Are you sure you want to delete?')">
                                     Delete
                                 </a>
 
